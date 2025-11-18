@@ -26,7 +26,7 @@ A2DA
 Due to the large size of the multilingual datasets used in A²DA, they are stored externally on Google Drive.
 
 
-Download all datasets from [Download all datasets from Google!](https://datasetsearch.research.google.com/):
+Download all datasets from [Download all datasets from Google!](https://drive.google.com/file/d/1K5ThnEzwdKld9OJPe7hvlDgZrnJPbBq6/view?usp=sharing):
 
 Please ensure that the downloaded dataset and embedding file conform to the above model evaluation architecture.
 
