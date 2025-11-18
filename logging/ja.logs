@@ -1,0 +1,861 @@
+18-Nov-25 02:44:38 - train - hello
+18-Nov-25 02:44:38 - train - Using GPU [cuda:7] (CUDA_VISIBLE_DEVICES set)--------------------------------------------------------------------------------
+18-Nov-25 02:44:38 - train - Number of KGs is 5
+18-Nov-25 02:44:38 - train - Number of KGs is 5
+18-Nov-25 02:44:38 - train - Loading embedding name from file...
+18-Nov-25 02:44:42 - train - Model initialization done!
+18-Nov-25 02:44:42 - train - Epoch: 1
+18-Nov-25 02:44:42 - train - Alignment acc: el_ja
+18-Nov-25 02:44:43 - train - Hits@[1, 3, 5, 10] = [78.327 83.363 85.252 86.421]%, mr = 32.066, mrr = 0.814711
+18-Nov-25 02:44:46 - train - Epoch: 1, completion loss : 11.8525
+18-Nov-25 02:44:48 - train - Epoch: 1, completion loss : 9.8429
+18-Nov-25 02:44:49 - train - Epoch: 1, align loss: 0.6470
+18-Nov-25 02:44:49 - train - [ja]
+18-Nov-25 02:44:49 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:44:51 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:44:51 - train - Hits @3: 0.02235607552415151
+18-Nov-25 02:44:51 - train - Hits @10: 0.051083053399745164
+18-Nov-25 02:44:51 - train - Mean rank: 4135.774585891347
+18-Nov-25 02:44:51 - train - Mean reciprocal rank: 0.019023741014726866
+18-Nov-25 02:44:51 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:44:51 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:44:51 - train - Hits @3: 0.020814061054579093
+18-Nov-25 02:44:51 - train - Hits @10: 0.05180388529139685
+18-Nov-25 02:44:51 - train - Mean rank: 4093.3385753931543
+18-Nov-25 02:44:51 - train - Mean reciprocal rank: 0.019458392041139586
+18-Nov-25 02:44:51 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0208, Hits@10: 0.0518, MRR: 0.0195
+18-Nov-25 02:44:52 - train - Alignment acc: el_en
+18-Nov-25 02:44:52 - train - Hits@[1, 3, 5, 10] = [35.702 46.14  51.93  57.895]%, mr = 54.021, mrr = 0.435923
+18-Nov-25 02:44:56 - train - Epoch: 1, completion loss : 7.4597
+18-Nov-25 02:45:06 - train - Epoch: 1, completion loss : 6.7861
+18-Nov-25 02:45:07 - train - Epoch: 1, align loss: 0.6037
+18-Nov-25 02:45:07 - train - [ja]
+18-Nov-25 02:45:07 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:45:09 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:45:09 - train - Hits @3: 0.03486621105061972
+18-Nov-25 02:45:09 - train - Hits @10: 0.07494497857060119
+18-Nov-25 02:45:09 - train - Mean rank: 3284.6021081895055
+18-Nov-25 02:45:09 - train - Mean reciprocal rank: 0.027450504686604066
+18-Nov-25 02:45:09 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:45:09 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:45:09 - train - Hits @3: 0.03145235892691952
+18-Nov-25 02:45:09 - train - Hits @10: 0.07354301572617947
+18-Nov-25 02:45:09 - train - Mean rank: 3175.1040703052727
+18-Nov-25 02:45:09 - train - Mean reciprocal rank: 0.0267656084875674
+18-Nov-25 02:45:09 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0315, Hits@10: 0.0735, MRR: 0.0268
+18-Nov-25 02:45:10 - train - Alignment acc: es_en
+18-Nov-25 02:45:12 - train - Hits@[1, 3, 5, 10] = [45.885 56.567 60.266 64.963]%, mr = 142.007, mrr = 0.527499
+18-Nov-25 02:45:32 - train - hello
+18-Nov-25 02:45:32 - train - Using GPU [cuda:0] (CUDA_VISIBLE_DEVICES set)--------------------------------------------------------------------------------
+18-Nov-25 02:45:32 - train - Number of KGs is 5
+18-Nov-25 02:45:32 - train - Number of KGs is 5
+18-Nov-25 02:45:32 - train - Loading embedding name from file...
+18-Nov-25 02:45:36 - train - Model initialization done!
+18-Nov-25 02:45:36 - train - Epoch: 1
+18-Nov-25 02:45:36 - train - Alignment acc: el_ja
+18-Nov-25 02:45:37 - train - Hits@[1, 3, 5, 10] = [78.597 83.903 85.522 86.691]%, mr = 26.147, mrr = 0.818444
+18-Nov-25 02:45:40 - train - Epoch: 1, completion loss : 11.8856
+18-Nov-25 02:45:44 - train - Epoch: 1, completion loss : 9.7600
+18-Nov-25 02:45:44 - train - Epoch: 1, align loss: 0.6623
+18-Nov-25 02:45:44 - train - [ja]
+18-Nov-25 02:45:44 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:45:46 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:45:46 - train - Hits @3: 0.02270357928877563
+18-Nov-25 02:45:46 - train - Hits @10: 0.054210587281362216
+18-Nov-25 02:45:46 - train - Mean rank: 3755.1377273253793
+18-Nov-25 02:45:46 - train - Mean reciprocal rank: 0.019961977447271816
+18-Nov-25 02:45:46 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:45:47 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:45:47 - train - Hits @3: 0.0272895467160037
+18-Nov-25 02:45:47 - train - Hits @10: 0.05504162812210916
+18-Nov-25 02:45:47 - train - Mean rank: 3688.5152636447733
+18-Nov-25 02:45:47 - train - Mean reciprocal rank: 0.02160485710822214
+18-Nov-25 02:45:47 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0273, Hits@10: 0.0550, MRR: 0.0216
+18-Nov-25 02:45:47 - train - Alignment acc: el_en
+18-Nov-25 02:45:48 - train - Hits@[1, 3, 5, 10] = [42.281 55.702 61.667 68.86 ]%, mr = 41.184, mrr = 0.514789
+18-Nov-25 02:45:52 - train - Epoch: 1, completion loss : 7.3849
+18-Nov-25 02:46:02 - train - Epoch: 1, completion loss : 6.6993
+18-Nov-25 02:46:02 - train - Epoch: 1, align loss: 0.6361
+18-Nov-25 02:46:03 - train - [ja]
+18-Nov-25 02:46:03 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:46:05 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:46:05 - train - Hits @3: 0.03683539905015638
+18-Nov-25 02:46:05 - train - Hits @10: 0.07784084327580215
+18-Nov-25 02:46:05 - train - Mean rank: 3190.352484651917
+18-Nov-25 02:46:05 - train - Mean reciprocal rank: 0.028470780185279803
+18-Nov-25 02:46:05 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:46:06 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:46:06 - train - Hits @3: 0.0393154486586494
+18-Nov-25 02:46:06 - train - Hits @10: 0.07724329324699353
+18-Nov-25 02:46:06 - train - Mean rank: 3109.7659574468084
+18-Nov-25 02:46:06 - train - Mean reciprocal rank: 0.029263910803400434
+18-Nov-25 02:46:06 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0393, Hits@10: 0.0772, MRR: 0.0293
+18-Nov-25 02:46:06 - train - Alignment acc: es_en
+18-Nov-25 02:46:08 - train - Hits@[1, 3, 5, 10] = [52.244 64.131 67.747 72.943]%, mr = 91.532, mrr = 0.595027
+18-Nov-25 02:46:20 - train - Epoch: 1, completion loss : 8.3676
+18-Nov-25 02:46:33 - train - Epoch: 1, completion loss : 6.5839
+18-Nov-25 02:46:33 - train - Epoch: 1, align loss: 0.6705
+18-Nov-25 02:46:33 - train - [ja]
+18-Nov-25 02:46:33 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:46:35 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:46:35 - train - Hits @3: 0.03648789528553226
+18-Nov-25 02:46:35 - train - Hits @10: 0.07726167033476196
+18-Nov-25 02:46:35 - train - Mean rank: 3202.7854743426387
+18-Nov-25 02:46:35 - train - Mean reciprocal rank: 0.028307124165056468
+18-Nov-25 02:46:35 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0393, Hits@10: 0.0772, MRR: 0.0293
+18-Nov-25 02:46:35 - train - Alignment acc: el_fr
+18-Nov-25 02:57:07 - train - hello
+18-Nov-25 02:57:07 - train - Using GPU [cuda:0] (CUDA_VISIBLE_DEVICES set)--------------------------------------------------------------------------------
+18-Nov-25 02:57:07 - train - Number of KGs is 5
+18-Nov-25 02:57:07 - train - Number of KGs is 5
+18-Nov-25 02:57:07 - train - Loading embedding name from file...
+18-Nov-25 02:57:11 - train - Model initialization done!
+18-Nov-25 02:57:11 - train - Epoch: 1
+18-Nov-25 02:57:11 - train - Alignment acc: el_ja
+18-Nov-25 02:57:12 - train - Hits@[1, 3, 5, 10] = [79.137 83.723 85.072 86.96 ]%, mr = 26.965, mrr = 0.819767
+18-Nov-25 02:57:15 - train - Epoch: 1, completion loss : 12.1282
+18-Nov-25 02:57:18 - train - Epoch: 1, completion loss : 9.8768
+18-Nov-25 02:57:19 - train - Epoch: 1, align loss: 0.6661
+18-Nov-25 02:57:19 - train - [ja]
+18-Nov-25 02:57:19 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:57:21 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:57:21 - train - Hits @3: 0.02270357928877563
+18-Nov-25 02:57:21 - train - Hits @10: 0.050735549635121044
+18-Nov-25 02:57:21 - train - Mean rank: 4089.9518128113054
+18-Nov-25 02:57:21 - train - Mean reciprocal rank: 0.019563478570131108
+18-Nov-25 02:57:21 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:57:21 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:57:21 - train - Hits @3: 0.025901942645698426
+18-Nov-25 02:57:21 - train - Hits @10: 0.0513413506012951
+18-Nov-25 02:57:21 - train - Mean rank: 4051.4019426456985
+18-Nov-25 02:57:21 - train - Mean reciprocal rank: 0.020770038847550364
+18-Nov-25 02:57:21 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0259, Hits@10: 0.0513, MRR: 0.0208
+18-Nov-25 02:57:22 - train - Alignment acc: el_en
+18-Nov-25 02:57:23 - train - Hits@[1, 3, 5, 10] = [42.018 55.526 61.491 67.895]%, mr = 41.760, mrr = 0.510580
+18-Nov-25 02:57:27 - train - Epoch: 1, completion loss : 7.4558
+18-Nov-25 02:57:37 - train - Epoch: 1, completion loss : 6.6957
+18-Nov-25 02:57:37 - train - Epoch: 1, align loss: 0.6272
+18-Nov-25 02:57:37 - train - [ja]
+18-Nov-25 02:57:37 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:57:40 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:57:40 - train - Hits @3: 0.033592030580331285
+18-Nov-25 02:57:40 - train - Hits @10: 0.07575582068805746
+18-Nov-25 02:57:40 - train - Mean rank: 3345.7840843275803
+18-Nov-25 02:57:40 - train - Mean reciprocal rank: 0.02721327279730205
+18-Nov-25 02:57:40 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:57:40 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:57:40 - train - Hits @3: 0.03839037927844589
+18-Nov-25 02:57:40 - train - Hits @10: 0.0730804810360777
+18-Nov-25 02:57:40 - train - Mean rank: 3277.963459759482
+18-Nov-25 02:57:40 - train - Mean reciprocal rank: 0.029066792331047246
+18-Nov-25 02:57:40 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0384, Hits@10: 0.0731, MRR: 0.0291
+18-Nov-25 02:57:41 - train - Alignment acc: es_en
+18-Nov-25 02:57:42 - train - Hits@[1, 3, 5, 10] = [51.496 62.261 67.29  71.945]%, mr = 90.152, mrr = 0.586158
+18-Nov-25 02:57:54 - train - Epoch: 1, completion loss : 8.4139
+18-Nov-25 02:58:07 - train - Epoch: 1, completion loss : 6.5957
+18-Nov-25 02:58:07 - train - Epoch: 1, align loss: 0.6742
+18-Nov-25 02:58:07 - train - [ja]
+18-Nov-25 02:58:07 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:58:09 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:58:09 - train - Hits @3: 0.03428703810957952
+18-Nov-25 02:58:09 - train - Hits @10: 0.07494497857060119
+18-Nov-25 02:58:09 - train - Mean rank: 3526.271747943936
+18-Nov-25 02:58:09 - train - Mean reciprocal rank: 0.027295552712522556
+18-Nov-25 02:58:09 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:58:10 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:58:10 - train - Hits @3: 0.041628122109158186
+18-Nov-25 02:58:10 - train - Hits @10: 0.07724329324699353
+18-Nov-25 02:58:10 - train - Mean rank: 3471.0911193339502
+18-Nov-25 02:58:10 - train - Mean reciprocal rank: 0.02951328839827183
+18-Nov-25 02:58:10 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0416, Hits@10: 0.0772, MRR: 0.0295
+18-Nov-25 02:58:10 - train - Alignment acc: el_fr
+18-Nov-25 02:58:11 - train - Hits@[1, 3, 5, 10] = [43.755 57.293 60.961 65.852]%, mr = 53.241, mrr = 0.520658
+18-Nov-25 02:58:15 - train - Epoch: 1, completion loss : 6.2682
+18-Nov-25 02:58:21 - train - Epoch: 1, completion loss : 5.4522
+18-Nov-25 02:58:21 - train - Epoch: 1, align loss: 0.5837
+18-Nov-25 02:58:21 - train - [ja]
+18-Nov-25 02:58:21 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:58:24 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:58:24 - train - Hits @3: 0.03428703810957952
+18-Nov-25 02:58:24 - train - Hits @10: 0.07367079810031275
+18-Nov-25 02:58:24 - train - Mean rank: 3278.293756515696
+18-Nov-25 02:58:24 - train - Mean reciprocal rank: 0.026715843582219935
+18-Nov-25 02:58:24 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0416, Hits@10: 0.0772, MRR: 0.0295
+18-Nov-25 02:58:24 - train - Alignment acc: es_fr
+18-Nov-25 02:58:26 - train - Hits@[1, 3, 5, 10] = [64.308 72.264 74.505 78.286]%, mr = 102.739, mrr = 0.692349
+18-Nov-25 02:58:37 - train - Epoch: 1, completion loss : 5.9367
+18-Nov-25 02:58:45 - train - Epoch: 1, completion loss : 4.7793
+18-Nov-25 02:58:45 - train - Epoch: 1, align loss: 0.8557
+18-Nov-25 02:58:45 - train - [ja]
+18-Nov-25 02:58:45 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:58:47 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:58:47 - train - Hits @3: 0.03463454187420364
+18-Nov-25 02:58:47 - train - Hits @10: 0.07390246727672883
+18-Nov-25 02:58:47 - train - Mean rank: 3553.195528784895
+18-Nov-25 02:58:47 - train - Mean reciprocal rank: 0.026722499434820263
+18-Nov-25 02:58:47 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0416, Hits@10: 0.0772, MRR: 0.0295
+18-Nov-25 02:58:47 - train - Alignment acc: ja_es
+18-Nov-25 02:58:49 - train - Hits@[1, 3, 5, 10] = [41.137 50.466 53.732 57.082]%, mr = 276.800, mrr = 0.469408
+18-Nov-25 02:58:56 - train - Epoch: 1, completion loss : 6.7206
+18-Nov-25 02:59:04 - train - Epoch: 1, completion loss : 5.3458
+18-Nov-25 02:59:04 - train - Epoch: 1, align loss: 0.7356
+18-Nov-25 02:59:04 - train - [ja]
+18-Nov-25 02:59:04 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:59:06 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:59:06 - train - Hits @3: 0.07865168539325842
+18-Nov-25 02:59:06 - train - Hits @10: 0.15985173172709372
+18-Nov-25 02:59:06 - train - Mean rank: 1458.311826711456
+18-Nov-25 02:59:06 - train - Mean reciprocal rank: 0.05815738428875014
+18-Nov-25 02:59:06 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:59:07 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:59:07 - train - Hits @3: 0.0786308973172988
+18-Nov-25 02:59:07 - train - Hits @10: 0.16651248843663274
+18-Nov-25 02:59:07 - train - Mean rank: 1377.4278445883442
+18-Nov-25 02:59:07 - train - Mean reciprocal rank: 0.06147999739479199
+18-Nov-25 02:59:07 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0786, Hits@10: 0.1665, MRR: 0.0615
+18-Nov-25 02:59:07 - train - Alignment acc: el_es
+18-Nov-25 02:59:08 - train - Hits@[1, 3, 5, 10] = [72.152 82.007 85.353 88.969]%, mr = 19.579, mrr = 0.780530
+18-Nov-25 02:59:12 - train - Epoch: 1, completion loss : 6.3541
+18-Nov-25 02:59:20 - train - Epoch: 1, completion loss : 4.4470
+18-Nov-25 02:59:20 - train - Epoch: 1, align loss: 0.7825
+18-Nov-25 02:59:20 - train - [ja]
+18-Nov-25 02:59:20 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:59:23 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 02:59:23 - train - Hits @3: 0.0788833545696745
+18-Nov-25 02:59:23 - train - Hits @10: 0.1628634310205027
+18-Nov-25 02:59:23 - train - Mean rank: 1479.0259469477587
+18-Nov-25 02:59:23 - train - Mean reciprocal rank: 0.059322554143575755
+18-Nov-25 02:59:23 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:59:23 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 02:59:23 - train - Hits @3: 0.08325624421831637
+18-Nov-25 02:59:23 - train - Hits @10: 0.1692876965772433
+18-Nov-25 02:59:23 - train - Mean rank: 1406.6369102682702
+18-Nov-25 02:59:23 - train - Mean reciprocal rank: 0.06262024791550018
+18-Nov-25 02:59:23 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0833, Hits@10: 0.1693, MRR: 0.0626
+18-Nov-25 02:59:24 - train - Alignment acc: ja_fr
+18-Nov-25 02:59:26 - train - Hits@[1, 3, 5, 10] = [64.265 72.693 74.758 77.455]%, mr = 115.954, mrr = 0.692819
+18-Nov-25 02:59:33 - train - Epoch: 1, completion loss : 5.5766
+18-Nov-25 02:59:40 - train - Epoch: 1, completion loss : 3.6376
+18-Nov-25 02:59:40 - train - Epoch: 1, align loss: 0.7169
+18-Nov-25 02:59:40 - train - [ja]
+18-Nov-25 02:59:40 - train - KG completion on eval set [ja]!!!
+18-Nov-25 02:59:43 - train - Hits @1: 0.0009266767056643114
+18-Nov-25 02:59:43 - train - Hits @3: 0.1282288891462991
+18-Nov-25 02:59:43 - train - Hits @10: 0.28252056063940695
+18-Nov-25 02:59:43 - train - Mean rank: 894.3099733580447
+18-Nov-25 02:59:43 - train - Mean reciprocal rank: 0.09464966167525163
+18-Nov-25 02:59:43 - train - KG completion on test set [ja]!!!
+18-Nov-25 02:59:43 - train - Hits @1: 0.002312673450508788
+18-Nov-25 02:59:43 - train - Hits @3: 0.14246068455134134
+18-Nov-25 02:59:43 - train - Hits @10: 0.3251618871415356
+18-Nov-25 02:59:43 - train - Mean rank: 810.0929694727105
+18-Nov-25 02:59:43 - train - Mean reciprocal rank: 0.10814233497972325
+18-Nov-25 02:59:43 - train - Best epoch: 1, Hits@1: 0.0023, Hits@3: 0.1425, Hits@10: 0.3252, MRR: 0.1081
+18-Nov-25 02:59:44 - train - Alignment acc: ja_en
+18-Nov-25 02:59:45 - train - Hits@[1, 3, 5, 10] = [60.53  70.949 74.26  78.234]%, mr = 75.929, mrr = 0.668755
+18-Nov-25 02:59:54 - train - Epoch: 1, completion loss : 4.9088
+18-Nov-25 03:00:06 - train - Epoch: 1, completion loss : 4.4912
+18-Nov-25 03:00:06 - train - Epoch: 1, align loss: 0.7097
+18-Nov-25 03:00:06 - train - [ja]
+18-Nov-25 03:00:06 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:00:08 - train - Hits @1: 0.0037067068226572454
+18-Nov-25 03:00:08 - train - Hits @3: 0.17328854395922622
+18-Nov-25 03:00:08 - train - Hits @10: 0.3596663963859609
+18-Nov-25 03:00:08 - train - Mean rank: 653.5758137379821
+18-Nov-25 03:00:08 - train - Mean reciprocal rank: 0.12125382237784245
+18-Nov-25 03:00:08 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:00:09 - train - Hits @1: 0.0032377428307123032
+18-Nov-25 03:00:09 - train - Hits @3: 0.19935245143385755
+18-Nov-25 03:00:09 - train - Hits @10: 0.4051803885291397
+18-Nov-25 03:00:09 - train - Mean rank: 572.4653098982424
+18-Nov-25 03:00:09 - train - Mean reciprocal rank: 0.13629486323156872
+18-Nov-25 03:00:09 - train - Best epoch: 1, Hits@1: 0.0032, Hits@3: 0.1994, Hits@10: 0.4052, MRR: 0.1363
+18-Nov-25 03:00:10 - train - Alignment acc: en_fr
+18-Nov-25 03:00:12 - train - Hits@[1, 3, 5, 10] = [70.042 79.327 82.499 85.747]%, mr = 78.086, mrr = 0.756275
+18-Nov-25 03:00:28 - train - Epoch: 1, completion loss : 3.8096
+18-Nov-25 03:00:38 - train - Epoch: 1, completion loss : 2.9796
+18-Nov-25 03:00:38 - train - Epoch: 1, align loss: 0.7391
+18-Nov-25 03:00:38 - train - [ja]
+18-Nov-25 03:00:38 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:00:40 - train - Hits @1: 0.016680180701957606
+18-Nov-25 03:00:40 - train - Hits @3: 0.19031622842580795
+18-Nov-25 03:00:40 - train - Hits @10: 0.37958994555774356
+18-Nov-25 03:00:40 - train - Mean rank: 695.3768099154407
+18-Nov-25 03:00:40 - train - Mean reciprocal rank: 0.13656178646424136
+18-Nov-25 03:00:40 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:00:40 - train - Hits @1: 0.020814061054579093
+18-Nov-25 03:00:40 - train - Hits @3: 0.2247918593894542
+18-Nov-25 03:00:40 - train - Hits @10: 0.4301572617946346
+18-Nov-25 03:00:40 - train - Mean rank: 610.3996299722479
+18-Nov-25 03:00:40 - train - Mean reciprocal rank: 0.1566079999771986
+18-Nov-25 03:00:40 - train - Best epoch: 1, Hits@1: 0.0208, Hits@3: 0.2248, Hits@10: 0.4302, MRR: 0.1566
+18-Nov-25 03:00:42 - train - Hits@[1, 3, 5, 10] = [79.406 88.939 90.468 93.255]%, mr = 7.833, mrr = 0.847849
+18-Nov-25 03:00:43 - train - Hits@[1, 3, 5, 10] = [80.614 88.333 90.789 92.632]%, mr = 9.960, mrr = 0.852248
+18-Nov-25 03:00:45 - train - Hits@[1, 3, 5, 10] = [79.551 87.157 89.152 91.355]%, mr = 21.638, mrr = 0.839279
+18-Nov-25 03:00:47 - train - Hits@[1, 3, 5, 10] = [80.087 89.345 91.616 93.624]%, mr = 11.476, mrr = 0.852126
+18-Nov-25 03:00:49 - train - Hits@[1, 3, 5, 10] = [83.209 89.407 91.385 93.319]%, mr = 18.304, mrr = 0.868931
+18-Nov-25 03:00:51 - train - Hits@[1, 3, 5, 10] = [67.388 76.718 79.389 82.188]%, mr = 51.186, mrr = 0.729664
+18-Nov-25 03:00:52 - train - Hits@[1, 3, 5, 10] = [82.278 91.591 93.128 94.575]%, mr = 7.305, mrr = 0.872512
+18-Nov-25 03:00:54 - train - Hits@[1, 3, 5, 10] = [75.053 83.102 85.082 87.484]%, mr = 39.565, mrr = 0.797002
+18-Nov-25 03:00:57 - train - Hits@[1, 3, 5, 10] = [66.269 75.806 78.72  82.119]%, mr = 57.530, mrr = 0.720350
+18-Nov-25 03:00:59 - train - Hits@[1, 3, 5, 10] = [71.953 81.544 84.219 86.855]%, mr = 51.145, mrr = 0.775255
+18-Nov-25 03:00:59 - train - KGA (alignment) eval — Epoch 1: Hits@[1, 3, 5, 10] = [75.4908 84.0296 86.3011 88.7322]%, mr = 32.650, mrr = 0.804567
+18-Nov-25 03:00:59 - train - Epoch: 2
+18-Nov-25 03:01:02 - train - Epoch: 2, completion loss : 5.2543
+18-Nov-25 03:01:05 - train - Epoch: 2, completion loss : 4.0794
+18-Nov-25 03:01:05 - train - Epoch: 2, align loss: 0.4856
+18-Nov-25 03:01:05 - train - [ja]
+18-Nov-25 03:01:05 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:01:08 - train - Hits @1: 0.004633383528321557
+18-Nov-25 03:01:08 - train - Hits @3: 0.1824394764276613
+18-Nov-25 03:01:08 - train - Hits @10: 0.37901077261670335
+18-Nov-25 03:01:08 - train - Mean rank: 579.0316228425808
+18-Nov-25 03:01:08 - train - Mean reciprocal rank: 0.12874794838105424
+18-Nov-25 03:01:08 - train - Best epoch: 1, Hits@1: 0.0208, Hits@3: 0.2248, Hits@10: 0.4302, MRR: 0.1566
+18-Nov-25 03:01:11 - train - Epoch: 2, completion loss : 4.6475
+18-Nov-25 03:01:21 - train - Epoch: 2, completion loss : 2.8126
+18-Nov-25 03:01:21 - train - Epoch: 2, align loss: 0.4849
+18-Nov-25 03:01:21 - train - [ja]
+18-Nov-25 03:01:21 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:01:23 - train - Hits @1: 0.02780030116992934
+18-Nov-25 03:01:23 - train - Hits @3: 0.20618556701030927
+18-Nov-25 03:01:23 - train - Hits @10: 0.3931425923780841
+18-Nov-25 03:01:23 - train - Mean rank: 610.4194370439013
+18-Nov-25 03:01:23 - train - Mean reciprocal rank: 0.15058952746728949
+18-Nov-25 03:01:23 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:01:24 - train - Hits @1: 0.0393154486586494
+18-Nov-25 03:01:24 - train - Hits @3: 0.24699352451433856
+18-Nov-25 03:01:24 - train - Hits @10: 0.44588344125809437
+18-Nov-25 03:01:24 - train - Mean rank: 528.7391304347826
+18-Nov-25 03:01:24 - train - Mean reciprocal rank: 0.17537022962215706
+18-Nov-25 03:01:24 - train - Best epoch: 2, Hits@1: 0.0393, Hits@3: 0.2470, Hits@10: 0.4459, MRR: 0.1754
+18-Nov-25 03:01:33 - train - Epoch: 2, completion loss : 3.1225
+18-Nov-25 03:01:46 - train - Epoch: 2, completion loss : 2.4519
+18-Nov-25 03:01:46 - train - Epoch: 2, align loss: 0.5585
+18-Nov-25 03:01:47 - train - [ja]
+18-Nov-25 03:01:47 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:01:49 - train - Hits @1: 0.04181628634310205
+18-Nov-25 03:01:49 - train - Hits @3: 0.20884976253909418
+18-Nov-25 03:01:49 - train - Hits @10: 0.38862504343797055
+18-Nov-25 03:01:49 - train - Mean rank: 652.0304644966988
+18-Nov-25 03:01:49 - train - Mean reciprocal rank: 0.15799975131837177
+18-Nov-25 03:01:49 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:01:49 - train - Hits @1: 0.05735430157261795
+18-Nov-25 03:01:49 - train - Hits @3: 0.2530064754856614
+18-Nov-25 03:01:49 - train - Hits @10: 0.4398704902867715
+18-Nov-25 03:01:49 - train - Mean rank: 567.6877890841813
+18-Nov-25 03:01:49 - train - Mean reciprocal rank: 0.1865806246890539
+18-Nov-25 03:01:49 - train - Best epoch: 2, Hits@1: 0.0574, Hits@3: 0.2530, Hits@10: 0.4399, MRR: 0.1866
+18-Nov-25 03:01:52 - train - Epoch: 2, completion loss : 4.1702
+18-Nov-25 03:01:59 - train - Epoch: 2, completion loss : 1.8856
+18-Nov-25 03:01:59 - train - Epoch: 2, align loss: 0.5075
+18-Nov-25 03:01:59 - train - [ja]
+18-Nov-25 03:01:59 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:02:01 - train - Hits @1: 0.04262712846055832
+18-Nov-25 03:02:01 - train - Hits @3: 0.21116645430325495
+18-Nov-25 03:02:01 - train - Hits @10: 0.3911734043785474
+18-Nov-25 03:02:01 - train - Mean rank: 634.4432989690722
+18-Nov-25 03:02:01 - train - Mean reciprocal rank: 0.1589333167862732
+18-Nov-25 03:02:01 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:02:01 - train - Hits @1: 0.06105457909343201
+18-Nov-25 03:02:01 - train - Hits @3: 0.25393154486586494
+18-Nov-25 03:02:01 - train - Hits @10: 0.44588344125809437
+18-Nov-25 03:02:01 - train - Mean rank: 554.2049028677151
+18-Nov-25 03:02:01 - train - Mean reciprocal rank: 0.18917080568239356
+18-Nov-25 03:02:01 - train - Best epoch: 2, Hits@1: 0.0611, Hits@3: 0.2539, Hits@10: 0.4459, MRR: 0.1892
+18-Nov-25 03:02:10 - train - Epoch: 2, completion loss : 2.4069
+18-Nov-25 03:02:18 - train - Epoch: 2, completion loss : 1.7168
+18-Nov-25 03:02:18 - train - Epoch: 2, align loss: 0.5840
+18-Nov-25 03:02:19 - train - [ja]
+18-Nov-25 03:02:19 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:02:21 - train - Hits @1: 0.05038804587049693
+18-Nov-25 03:02:21 - train - Hits @3: 0.20873392795088613
+18-Nov-25 03:02:21 - train - Hits @10: 0.38561334414456155
+18-Nov-25 03:02:21 - train - Mean rank: 667.6457778292598
+18-Nov-25 03:02:21 - train - Mean reciprocal rank: 0.16143486220749664
+18-Nov-25 03:02:21 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:02:21 - train - Hits @1: 0.0698427382053654
+18-Nov-25 03:02:21 - train - Hits @3: 0.25809435707678074
+18-Nov-25 03:02:21 - train - Hits @10: 0.4338575393154487
+18-Nov-25 03:02:21 - train - Mean rank: 585.4653098982424
+18-Nov-25 03:02:21 - train - Mean reciprocal rank: 0.19355003498919962
+18-Nov-25 03:02:21 - train - Best epoch: 2, Hits@1: 0.0698, Hits@3: 0.2581, Hits@10: 0.4339, MRR: 0.1936
+18-Nov-25 03:02:26 - train - Epoch: 2, completion loss : 2.8657
+18-Nov-25 03:02:34 - train - Epoch: 2, completion loss : 2.1544
+18-Nov-25 03:02:35 - train - Epoch: 2, align loss: 0.5458
+18-Nov-25 03:02:35 - train - [ja]
+18-Nov-25 03:02:35 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:02:37 - train - Hits @1: 0.0830533997451639
+18-Nov-25 03:02:37 - train - Hits @3: 0.2630603498204564
+18-Nov-25 03:02:37 - train - Hits @10: 0.42337541990038224
+18-Nov-25 03:02:37 - train - Mean rank: 505.30476080157536
+18-Nov-25 03:02:37 - train - Mean reciprocal rank: 0.2020803534494343
+18-Nov-25 03:02:37 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:02:37 - train - Hits @1: 0.0938945420906568
+18-Nov-25 03:02:37 - train - Hits @3: 0.2955596669750231
+18-Nov-25 03:02:37 - train - Hits @10: 0.4592969472710453
+18-Nov-25 03:02:37 - train - Mean rank: 433.1896392229417
+18-Nov-25 03:02:37 - train - Mean reciprocal rank: 0.2243163253176039
+18-Nov-25 03:02:37 - train - Best epoch: 2, Hits@1: 0.0939, Hits@3: 0.2956, Hits@10: 0.4593, MRR: 0.2243
+18-Nov-25 03:02:41 - train - Epoch: 2, completion loss : 3.6431
+18-Nov-25 03:02:49 - train - Epoch: 2, completion loss : 1.9423
+18-Nov-25 03:02:49 - train - Epoch: 2, align loss: 0.5790
+18-Nov-25 03:02:49 - train - [ja]
+18-Nov-25 03:02:49 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:02:51 - train - Hits @1: 0.08872929456735781
+18-Nov-25 03:02:51 - train - Hits @3: 0.2665353874666976
+18-Nov-25 03:02:51 - train - Hits @10: 0.4229120815475501
+18-Nov-25 03:02:51 - train - Mean rank: 514.056758948222
+18-Nov-25 03:02:51 - train - Mean reciprocal rank: 0.20623122277813838
+18-Nov-25 03:02:51 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:02:51 - train - Hits @1: 0.10314523589269195
+18-Nov-25 03:02:51 - train - Hits @3: 0.29879740980573544
+18-Nov-25 03:02:51 - train - Hits @10: 0.4611470860314524
+18-Nov-25 03:02:51 - train - Mean rank: 438.57724329324697
+18-Nov-25 03:02:51 - train - Mean reciprocal rank: 0.23060963727284803
+18-Nov-25 03:02:51 - train - Best epoch: 2, Hits@1: 0.1031, Hits@3: 0.2988, Hits@10: 0.4611, MRR: 0.2306
+18-Nov-25 03:02:57 - train - Epoch: 2, completion loss : 2.2535
+18-Nov-25 03:03:05 - train - Epoch: 2, completion loss : 1.3299
+18-Nov-25 03:03:05 - train - Epoch: 2, align loss: 0.5632
+18-Nov-25 03:03:05 - train - [ja]
+18-Nov-25 03:03:05 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:03:07 - train - Hits @1: 0.1035561218579868
+18-Nov-25 03:03:07 - train - Hits @3: 0.291671493107842
+18-Nov-25 03:03:07 - train - Hits @10: 0.4496698714236071
+18-Nov-25 03:03:07 - train - Mean rank: 434.3036024556933
+18-Nov-25 03:03:07 - train - Mean reciprocal rank: 0.22585493697546086
+18-Nov-25 03:03:07 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:03:08 - train - Hits @1: 0.1253469010175763
+18-Nov-25 03:03:08 - train - Hits @3: 0.3367252543940796
+18-Nov-25 03:03:08 - train - Hits @10: 0.4962997224791859
+18-Nov-25 03:03:08 - train - Mean rank: 369.2178538390379
+18-Nov-25 03:03:08 - train - Mean reciprocal rank: 0.258509805556988
+18-Nov-25 03:03:08 - train - Best epoch: 2, Hits@1: 0.1253, Hits@3: 0.3367, Hits@10: 0.4963, MRR: 0.2585
+18-Nov-25 03:03:13 - train - Epoch: 2, completion loss : 1.8728
+18-Nov-25 03:03:26 - train - Epoch: 2, completion loss : 1.6441
+18-Nov-25 03:03:26 - train - Epoch: 2, align loss: 0.5823
+18-Nov-25 03:03:26 - train - [ja]
+18-Nov-25 03:03:26 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:03:28 - train - Hits @1: 0.10494613691648326
+18-Nov-25 03:03:28 - train - Hits @3: 0.29954824510598865
+18-Nov-25 03:03:28 - train - Hits @10: 0.4808293756515696
+18-Nov-25 03:03:28 - train - Mean rank: 382.81165295957373
+18-Nov-25 03:03:28 - train - Mean reciprocal rank: 0.23412620092240294
+18-Nov-25 03:03:28 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:03:29 - train - Hits @1: 0.12349676225716928
+18-Nov-25 03:03:29 - train - Hits @3: 0.35106382978723405
+18-Nov-25 03:03:29 - train - Hits @10: 0.5282146160962072
+18-Nov-25 03:03:29 - train - Mean rank: 314.82978723404256
+18-Nov-25 03:03:29 - train - Mean reciprocal rank: 0.26799551079643474
+18-Nov-25 03:03:29 - train - Best epoch: 2, Hits@1: 0.1235, Hits@3: 0.3511, Hits@10: 0.5282, MRR: 0.2680
+18-Nov-25 03:03:43 - train - Epoch: 2, completion loss : 1.2871
+18-Nov-25 03:03:52 - train - Epoch: 2, completion loss : 1.0333
+18-Nov-25 03:03:52 - train - Epoch: 2, align loss: 0.6189
+18-Nov-25 03:03:52 - train - [ja]
+18-Nov-25 03:03:52 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:03:55 - train - Hits @1: 0.10934785126838874
+18-Nov-25 03:03:55 - train - Hits @3: 0.297463222518244
+18-Nov-25 03:03:55 - train - Hits @10: 0.47596432294683194
+18-Nov-25 03:03:55 - train - Mean rank: 410.07899918915786
+18-Nov-25 03:03:55 - train - Mean reciprocal rank: 0.23447987850168467
+18-Nov-25 03:03:55 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:03:55 - train - Hits @1: 0.12719703977798336
+18-Nov-25 03:03:55 - train - Hits @3: 0.3547641073080481
+18-Nov-25 03:03:55 - train - Hits @10: 0.528677150786309
+18-Nov-25 03:03:55 - train - Mean rank: 337.77243293246994
+18-Nov-25 03:03:55 - train - Mean reciprocal rank: 0.26815625523297165
+18-Nov-25 03:03:55 - train - Best epoch: 2, Hits@1: 0.1272, Hits@3: 0.3548, Hits@10: 0.5287, MRR: 0.2682
+18-Nov-25 03:03:56 - train - Hits@[1, 3, 5, 10] = [84.263 92.896 95.054 96.403]%, mr = 3.817, mrr = 0.891462
+18-Nov-25 03:03:58 - train - Hits@[1, 3, 5, 10] = [86.404 93.947 95.526 97.105]%, mr = 7.165, mrr = 0.905891
+18-Nov-25 03:04:00 - train - Hits@[1, 3, 5, 10] = [84.331 91.355 93.059 94.929]%, mr = 12.183, mrr = 0.883767
+18-Nov-25 03:04:01 - train - Hits@[1, 3, 5, 10] = [84.716 92.838 94.76  96.07 ]%, mr = 5.836, mrr = 0.893185
+18-Nov-25 03:04:03 - train - Hits@[1, 3, 5, 10] = [87.297 92.923 94.286 95.604]%, mr = 6.589, mrr = 0.904990
+18-Nov-25 03:04:05 - train - Hits@[1, 3, 5, 10] = [76.802 85.072 87.701 90.416]%, mr = 22.858, mrr = 0.818632
+18-Nov-25 03:04:07 - train - Hits@[1, 3, 5, 10] = [86.709 94.937 95.931 97.197]%, mr = 3.071, mrr = 0.910386
+18-Nov-25 03:04:09 - train - Hits@[1, 3, 5, 10] = [82.09  90.687 92.035 93.932]%, mr = 11.394, mrr = 0.868046
+18-Nov-25 03:04:11 - train - Hits@[1, 3, 5, 10] = [77.704 88.344 90.419 92.715]%, mr = 24.460, mrr = 0.835436
+18-Nov-25 03:04:14 - train - Hits@[1, 3, 5, 10] = [80.168 88.04  90.103 92.549]%, mr = 15.996, mrr = 0.848112
+18-Nov-25 03:04:14 - train - KGA (alignment) eval — Epoch 2: Hits@[1, 3, 5, 10] = [82.3695 90.3974 92.2167 94.1427]%, mr = 13.034, mrr = 0.869329
+18-Nov-25 03:04:14 - train - Best KGC — Epoch 2: Hits@1: 0.1272, Hits@3: 0.3548, Hits@10: 0.5287, MRR: 0.2682
+18-Nov-25 03:04:14 - train - Best KGA overall — Epoch 2: Hits@[1, 3, 5, 10] = [82.3695 90.3974 92.2167 94.1427]%, mr = 13.034, mrr = 0.869329
+18-Nov-25 03:04:14 - train - Training finished. Total runtime: 7m02s
+18-Nov-25 03:28:49 - train - hello
+18-Nov-25 03:28:49 - train - Using GPU [cuda:0] (CUDA_VISIBLE_DEVICES set)--------------------------------------------------------------------------------
+18-Nov-25 03:28:49 - train - Number of KGs is 5
+18-Nov-25 03:28:49 - train - Number of KGs is 5
+18-Nov-25 03:28:49 - train - Loading embedding name from file...
+18-Nov-25 03:28:53 - train - Model initialization done!
+18-Nov-25 03:28:53 - train - Epoch: 1
+18-Nov-25 03:28:53 - train - Alignment acc: el_ja
+18-Nov-25 03:28:54 - train - Hits@[1, 3, 5, 10] = [80.216 86.331 87.41  89.388]%, mr = 17.656, mrr = 0.838100
+18-Nov-25 03:28:57 - train - Epoch: 1, completion loss : 11.6101
+18-Nov-25 03:29:01 - train - Epoch: 1, completion loss : 9.5659
+18-Nov-25 03:29:01 - train - Epoch: 1, align loss: 0.6475
+18-Nov-25 03:29:01 - train - [ja]
+18-Nov-25 03:29:01 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:29:03 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:29:03 - train - Hits @3: 0.02490443646472837
+18-Nov-25 03:29:03 - train - Hits @10: 0.056643113633731035
+18-Nov-25 03:29:03 - train - Mean rank: 3756.656897949728
+18-Nov-25 03:29:03 - train - Mean reciprocal rank: 0.020741122105151732
+18-Nov-25 03:29:03 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:29:04 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 03:29:04 - train - Hits @3: 0.026364477335800184
+18-Nov-25 03:29:04 - train - Hits @10: 0.05596669750231267
+18-Nov-25 03:29:04 - train - Mean rank: 3721.3658649398703
+18-Nov-25 03:29:04 - train - Mean reciprocal rank: 0.022044066849833528
+18-Nov-25 03:29:04 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0264, Hits@10: 0.0560, MRR: 0.0220
+18-Nov-25 03:29:04 - train - Alignment acc: el_en
+18-Nov-25 03:29:05 - train - Hits@[1, 3, 5, 10] = [41.754 53.158 58.421 64.035]%, mr = 42.761, mrr = 0.499482
+18-Nov-25 03:29:09 - train - Epoch: 1, completion loss : 7.4163
+18-Nov-25 03:29:19 - train - Epoch: 1, completion loss : 6.7703
+18-Nov-25 03:29:20 - train - Epoch: 1, align loss: 0.6258
+18-Nov-25 03:29:20 - train - [ja]
+18-Nov-25 03:29:20 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:29:22 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:29:22 - train - Hits @3: 0.03509788022703579
+18-Nov-25 03:29:22 - train - Hits @10: 0.07818834704042626
+18-Nov-25 03:29:22 - train - Mean rank: 3076.733348777945
+18-Nov-25 03:29:22 - train - Mean reciprocal rank: 0.028025786237032082
+18-Nov-25 03:29:22 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:29:22 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 03:29:22 - train - Hits @3: 0.0393154486586494
+18-Nov-25 03:29:22 - train - Hits @10: 0.07909343200740056
+18-Nov-25 03:29:22 - train - Mean rank: 3035.436170212766
+18-Nov-25 03:29:22 - train - Mean reciprocal rank: 0.029853456107533875
+18-Nov-25 03:29:22 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0393, Hits@10: 0.0791, MRR: 0.0299
+18-Nov-25 03:29:23 - train - Alignment acc: es_en
+18-Nov-25 03:29:25 - train - Hits@[1, 3, 5, 10] = [45.802 57.398 60.765 66.002]%, mr = 152.736, mrr = 0.529765
+18-Nov-25 03:29:36 - train - Epoch: 1, completion loss : 8.3881
+18-Nov-25 03:29:49 - train - Epoch: 1, completion loss : 6.6073
+18-Nov-25 03:29:49 - train - Epoch: 1, align loss: 0.6533
+18-Nov-25 03:29:49 - train - [ja]
+18-Nov-25 03:29:49 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:29:52 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:29:52 - train - Hits @3: 0.036140391520908144
+18-Nov-25 03:29:52 - train - Hits @10: 0.07610332445268157
+18-Nov-25 03:29:52 - train - Mean rank: 3058.712151048303
+18-Nov-25 03:29:52 - train - Mean reciprocal rank: 0.02856785897139449
+18-Nov-25 03:29:52 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:29:52 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 03:29:52 - train - Hits @3: 0.039777983348751156
+18-Nov-25 03:29:52 - train - Hits @10: 0.07724329324699353
+18-Nov-25 03:29:52 - train - Mean rank: 3008.113320999075
+18-Nov-25 03:29:52 - train - Mean reciprocal rank: 0.030223866466012092
+18-Nov-25 03:29:52 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0398, Hits@10: 0.0772, MRR: 0.0302
+18-Nov-25 03:29:52 - train - Alignment acc: el_fr
+18-Nov-25 03:29:53 - train - Hits@[1, 3, 5, 10] = [37.991 50.306 54.323 59.476]%, mr = 76.896, mrr = 0.457871
+18-Nov-25 03:29:57 - train - Epoch: 1, completion loss : 6.2319
+18-Nov-25 03:30:04 - train - Epoch: 1, completion loss : 5.5030
+18-Nov-25 03:30:04 - train - Epoch: 1, align loss: 0.5589
+18-Nov-25 03:30:04 - train - [ja]
+18-Nov-25 03:30:04 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:30:06 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:30:06 - train - Hits @3: 0.034171203521371485
+18-Nov-25 03:30:06 - train - Hits @10: 0.07158577551256805
+18-Nov-25 03:30:06 - train - Mean rank: 2765.270589598054
+18-Nov-25 03:30:06 - train - Mean reciprocal rank: 0.027111329847967096
+18-Nov-25 03:30:06 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0398, Hits@10: 0.0772, MRR: 0.0302
+18-Nov-25 03:30:06 - train - Alignment acc: es_fr
+18-Nov-25 03:30:08 - train - Hits@[1, 3, 5, 10] = [60.835 69.187 71.868 75.604]%, mr = 148.279, mrr = 0.660597
+18-Nov-25 03:30:19 - train - Epoch: 1, completion loss : 5.9467
+18-Nov-25 03:30:27 - train - Epoch: 1, completion loss : 4.8273
+18-Nov-25 03:30:27 - train - Epoch: 1, align loss: 0.8859
+18-Nov-25 03:30:27 - train - [ja]
+18-Nov-25 03:30:27 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:30:30 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:30:30 - train - Hits @3: 0.03648789528553226
+18-Nov-25 03:30:30 - train - Hits @10: 0.07274412139464845
+18-Nov-25 03:30:30 - train - Mean rank: 2982.943241051778
+18-Nov-25 03:30:30 - train - Mean reciprocal rank: 0.027488783973757824
+18-Nov-25 03:30:30 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0398, Hits@10: 0.0772, MRR: 0.0302
+18-Nov-25 03:30:30 - train - Alignment acc: ja_es
+18-Nov-25 03:30:32 - train - Hits@[1, 3, 5, 10] = [37.532 45.886 48.813 53.053]%, mr = 319.182, mrr = 0.430243
+18-Nov-25 03:30:38 - train - Epoch: 1, completion loss : 6.6918
+18-Nov-25 03:30:47 - train - Epoch: 1, completion loss : 5.3342
+18-Nov-25 03:30:47 - train - Epoch: 1, align loss: 0.7481
+18-Nov-25 03:30:47 - train - [ja]
+18-Nov-25 03:30:47 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:30:49 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:30:49 - train - Hits @3: 0.07818834704042626
+18-Nov-25 03:30:49 - train - Hits @10: 0.16008340090350978
+18-Nov-25 03:30:49 - train - Mean rank: 1480.563998609985
+18-Nov-25 03:30:49 - train - Mean reciprocal rank: 0.05751752908434372
+18-Nov-25 03:30:49 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:30:50 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 03:30:50 - train - Hits @3: 0.0786308973172988
+18-Nov-25 03:30:50 - train - Hits @10: 0.1637372802960222
+18-Nov-25 03:30:50 - train - Mean rank: 1394.6341350601294
+18-Nov-25 03:30:50 - train - Mean reciprocal rank: 0.058655654328311164
+18-Nov-25 03:30:50 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0786, Hits@10: 0.1637, MRR: 0.0587
+18-Nov-25 03:30:50 - train - Alignment acc: el_es
+18-Nov-25 03:30:51 - train - Hits@[1, 3, 5, 10] = [67.631 79.385 82.278 85.986]%, mr = 26.326, mrr = 0.743890
+18-Nov-25 03:30:55 - train - Epoch: 1, completion loss : 6.3223
+18-Nov-25 03:31:03 - train - Epoch: 1, completion loss : 4.4429
+18-Nov-25 03:31:03 - train - Epoch: 1, align loss: 0.7942
+18-Nov-25 03:31:03 - train - [ja]
+18-Nov-25 03:31:03 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:31:06 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:31:06 - train - Hits @3: 0.07853585080505039
+18-Nov-25 03:31:06 - train - Hits @10: 0.16297926560871076
+18-Nov-25 03:31:06 - train - Mean rank: 1480.541179196108
+18-Nov-25 03:31:06 - train - Mean reciprocal rank: 0.05778603807404682
+18-Nov-25 03:31:06 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:31:06 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 03:31:06 - train - Hits @3: 0.07724329324699353
+18-Nov-25 03:31:06 - train - Hits @10: 0.16419981498612396
+18-Nov-25 03:31:06 - train - Mean rank: 1392.7169287696577
+18-Nov-25 03:31:06 - train - Mean reciprocal rank: 0.05969739187066112
+18-Nov-25 03:31:06 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.0772, Hits@10: 0.1642, MRR: 0.0597
+18-Nov-25 03:31:07 - train - Alignment acc: ja_fr
+18-Nov-25 03:31:09 - train - Hits@[1, 3, 5, 10] = [62.453 70.586 73.241 76.78 ]%, mr = 111.164, mrr = 0.674872
+18-Nov-25 03:31:16 - train - Epoch: 1, completion loss : 5.5192
+18-Nov-25 03:31:23 - train - Epoch: 1, completion loss : 3.6428
+18-Nov-25 03:31:24 - train - Epoch: 1, align loss: 0.7291
+18-Nov-25 03:31:24 - train - [ja]
+18-Nov-25 03:31:24 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:31:26 - train - Hits @1: 0.0004633383528321557
+18-Nov-25 03:31:26 - train - Hits @3: 0.12046797173636048
+18-Nov-25 03:31:26 - train - Hits @10: 0.2621336731147921
+18-Nov-25 03:31:26 - train - Mean rank: 911.8399165990965
+18-Nov-25 03:31:26 - train - Mean reciprocal rank: 0.08837249839628915
+18-Nov-25 03:31:26 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:31:27 - train - Hits @1: 0.0009250693802035153
+18-Nov-25 03:31:27 - train - Hits @3: 0.1364477335800185
+18-Nov-25 03:31:27 - train - Hits @10: 0.29093432007400555
+18-Nov-25 03:31:27 - train - Mean rank: 786.9259944495838
+18-Nov-25 03:31:27 - train - Mean reciprocal rank: 0.09997159169588404
+18-Nov-25 03:31:27 - train - Best epoch: 1, Hits@1: 0.0009, Hits@3: 0.1364, Hits@10: 0.2909, MRR: 0.1000
+18-Nov-25 03:31:27 - train - Alignment acc: ja_en
+18-Nov-25 03:31:29 - train - Hits@[1, 3, 5, 10] = [58.94  69.316 72.494 76.954]%, mr = 69.396, mrr = 0.654226
+18-Nov-25 03:31:37 - train - Epoch: 1, completion loss : 4.8619
+18-Nov-25 03:31:49 - train - Epoch: 1, completion loss : 4.5073
+18-Nov-25 03:31:49 - train - Epoch: 1, align loss: 0.7188
+18-Nov-25 03:31:49 - train - [ja]
+18-Nov-25 03:31:49 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:31:52 - train - Hits @1: 0.0024325263523688172
+18-Nov-25 03:31:52 - train - Hits @3: 0.1559133557280204
+18-Nov-25 03:31:52 - train - Hits @10: 0.33140275686319937
+18-Nov-25 03:31:52 - train - Mean rank: 673.3867716900266
+18-Nov-25 03:31:52 - train - Mean reciprocal rank: 0.1112132072847608
+18-Nov-25 03:31:52 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:31:52 - train - Hits @1: 0.0018501387604070306
+18-Nov-25 03:31:52 - train - Hits @3: 0.17298797409805736
+18-Nov-25 03:31:52 - train - Hits @10: 0.3774283071230342
+18-Nov-25 03:31:52 - train - Mean rank: 562.177150786309
+18-Nov-25 03:31:52 - train - Mean reciprocal rank: 0.12545108667270405
+18-Nov-25 03:31:52 - train - Best epoch: 1, Hits@1: 0.0019, Hits@3: 0.1730, Hits@10: 0.3774, MRR: 0.1255
+18-Nov-25 03:31:53 - train - Alignment acc: en_fr
+18-Nov-25 03:31:55 - train - Hits@[1, 3, 5, 10] = [69.469 79.022 82.614 85.556]%, mr = 63.415, mrr = 0.753073
+18-Nov-25 03:32:11 - train - Epoch: 1, completion loss : 3.8710
+18-Nov-25 03:32:21 - train - Epoch: 1, completion loss : 3.0299
+18-Nov-25 03:32:21 - train - Epoch: 1, align loss: 0.7415
+18-Nov-25 03:32:21 - train - [ja]
+18-Nov-25 03:32:21 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:32:24 - train - Hits @1: 0.007065909880690374
+18-Nov-25 03:32:24 - train - Hits @3: 0.17213019807714583
+18-Nov-25 03:32:24 - train - Hits @10: 0.3520213135642303
+18-Nov-25 03:32:24 - train - Mean rank: 706.8144329896908
+18-Nov-25 03:32:24 - train - Mean reciprocal rank: 0.12209503349317573
+18-Nov-25 03:32:24 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:32:24 - train - Hits @1: 0.005087881591119334
+18-Nov-25 03:32:24 - train - Hits @3: 0.20212765957446807
+18-Nov-25 03:32:24 - train - Hits @10: 0.4005550416281221
+18-Nov-25 03:32:24 - train - Mean rank: 584.413968547641
+18-Nov-25 03:32:24 - train - Mean reciprocal rank: 0.13869164363204003
+18-Nov-25 03:32:24 - train - Best epoch: 1, Hits@1: 0.0051, Hits@3: 0.2021, Hits@10: 0.4006, MRR: 0.1387
+18-Nov-25 03:32:26 - train - Hits@[1, 3, 5, 10] = [78.867 88.309 90.468 93.615]%, mr = 7.076, mrr = 0.843326
+18-Nov-25 03:32:27 - train - Hits@[1, 3, 5, 10] = [78.86  87.632 89.298 92.105]%, mr = 10.204, mrr = 0.838349
+18-Nov-25 03:32:29 - train - Hits@[1, 3, 5, 10] = [76.891 85.328 88.487 90.773]%, mr = 26.200, mrr = 0.820563
+18-Nov-25 03:32:31 - train - Hits@[1, 3, 5, 10] = [78.952 88.734 90.917 92.751]%, mr = 11.327, mrr = 0.843374
+18-Nov-25 03:32:33 - train - Hits@[1, 3, 5, 10] = [82.198 89.099 90.857 93.187]%, mr = 16.265, mrr = 0.862578
+18-Nov-25 03:32:35 - train - Hits@[1, 3, 5, 10] = [67.557 77.735 80.704 83.588]%, mr = 47.765, mrr = 0.736393
+18-Nov-25 03:32:36 - train - Hits@[1, 3, 5, 10] = [82.369 90.958 92.495 95.027]%, mr = 6.743, mrr = 0.871739
+18-Nov-25 03:32:38 - train - Hits@[1, 3, 5, 10] = [75.053 83.228 85.799 87.526]%, mr = 35.558, mrr = 0.798870
+18-Nov-25 03:32:40 - train - Hits@[1, 3, 5, 10] = [66.623 76.38  79.691 82.649]%, mr = 49.305, mrr = 0.726067
+18-Nov-25 03:32:43 - train - Hits@[1, 3, 5, 10] = [72.029 81.544 84.333 87.696]%, mr = 45.535, mrr = 0.776825
+18-Nov-25 03:32:43 - train - KGA (alignment) eval — Epoch 1: Hits@[1, 3, 5, 10] = [74.9004 83.8166 86.3701 88.9663]%, mr = 30.208, mrr = 0.801701
+18-Nov-25 03:32:43 - train - Epoch: 2
+18-Nov-25 03:32:46 - train - Epoch: 2, completion loss : 5.2215
+18-Nov-25 03:32:49 - train - Epoch: 2, completion loss : 4.0312
+18-Nov-25 03:32:49 - train - Epoch: 2, align loss: 0.4984
+18-Nov-25 03:32:49 - train - [ja]
+18-Nov-25 03:32:49 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:32:51 - train - Hits @1: 0.002895864705200973
+18-Nov-25 03:32:51 - train - Hits @3: 0.1640217769025831
+18-Nov-25 03:32:51 - train - Hits @10: 0.3466929225066605
+18-Nov-25 03:32:51 - train - Mean rank: 598.1685393258427
+18-Nov-25 03:32:51 - train - Mean reciprocal rank: 0.11731198907177216
+18-Nov-25 03:32:51 - train - Best epoch: 1, Hits@1: 0.0051, Hits@3: 0.2021, Hits@10: 0.4006, MRR: 0.1387
+18-Nov-25 03:32:54 - train - Epoch: 2, completion loss : 4.5995
+18-Nov-25 03:33:05 - train - Epoch: 2, completion loss : 2.8333
+18-Nov-25 03:33:05 - train - Epoch: 2, align loss: 0.4976
+18-Nov-25 03:33:05 - train - [ja]
+18-Nov-25 03:33:05 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:33:08 - train - Hits @1: 0.01853353411328623
+18-Nov-25 03:33:08 - train - Hits @3: 0.19054789760222401
+18-Nov-25 03:33:08 - train - Hits @10: 0.36777481756052355
+18-Nov-25 03:33:08 - train - Mean rank: 608.129734738793
+18-Nov-25 03:33:08 - train - Mean reciprocal rank: 0.13617776107591734
+18-Nov-25 03:33:08 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:33:08 - train - Hits @1: 0.016651248843663275
+18-Nov-25 03:33:08 - train - Hits @3: 0.2183163737280296
+18-Nov-25 03:33:08 - train - Hits @10: 0.4204440333024977
+18-Nov-25 03:33:08 - train - Mean rank: 492.2210915818686
+18-Nov-25 03:33:08 - train - Mean reciprocal rank: 0.1510508768009358
+18-Nov-25 03:33:08 - train - Best epoch: 2, Hits@1: 0.0167, Hits@3: 0.2183, Hits@10: 0.4204, MRR: 0.1511
+18-Nov-25 03:33:18 - train - Epoch: 2, completion loss : 3.1525
+18-Nov-25 03:33:31 - train - Epoch: 2, completion loss : 2.4780
+18-Nov-25 03:33:31 - train - Epoch: 2, align loss: 0.5635
+18-Nov-25 03:33:32 - train - [ja]
+18-Nov-25 03:33:32 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:33:34 - train - Hits @1: 0.036024556932700104
+18-Nov-25 03:33:34 - train - Hits @3: 0.19830881501216263
+18-Nov-25 03:33:34 - train - Hits @10: 0.37206069732422103
+18-Nov-25 03:33:34 - train - Mean rank: 628.8109579520445
+18-Nov-25 03:33:34 - train - Mean reciprocal rank: 0.14908280111488822
+18-Nov-25 03:33:34 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:33:35 - train - Hits @1: 0.03839037927844589
+18-Nov-25 03:33:35 - train - Hits @3: 0.22802960222016652
+18-Nov-25 03:33:35 - train - Hits @10: 0.42876965772432934
+18-Nov-25 03:33:35 - train - Mean rank: 510.1572617946346
+18-Nov-25 03:33:35 - train - Mean reciprocal rank: 0.1669775877001652
+18-Nov-25 03:33:35 - train - Best epoch: 2, Hits@1: 0.0384, Hits@3: 0.2280, Hits@10: 0.4288, MRR: 0.1670
+18-Nov-25 03:33:38 - train - Epoch: 2, completion loss : 4.0996
+18-Nov-25 03:33:45 - train - Epoch: 2, completion loss : 1.8771
+18-Nov-25 03:33:45 - train - Epoch: 2, align loss: 0.5017
+18-Nov-25 03:33:45 - train - [ja]
+18-Nov-25 03:33:45 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:33:47 - train - Hits @1: 0.039267925402525196
+18-Nov-25 03:33:47 - train - Hits @3: 0.1972663037182903
+18-Nov-25 03:33:47 - train - Hits @10: 0.37275570485346926
+18-Nov-25 03:33:47 - train - Mean rank: 625.5730337078652
+18-Nov-25 03:33:47 - train - Mean reciprocal rank: 0.1510848195198694
+18-Nov-25 03:33:47 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:33:48 - train - Hits @1: 0.04116558741905643
+18-Nov-25 03:33:48 - train - Hits @3: 0.2303422756706753
+18-Nov-25 03:33:48 - train - Hits @10: 0.42368177613321
+18-Nov-25 03:33:48 - train - Mean rank: 505.24653098982424
+18-Nov-25 03:33:48 - train - Mean reciprocal rank: 0.16921982183135623
+18-Nov-25 03:33:48 - train - Best epoch: 2, Hits@1: 0.0412, Hits@3: 0.2303, Hits@10: 0.4237, MRR: 0.1692
+18-Nov-25 03:33:57 - train - Epoch: 2, completion loss : 2.4330
+18-Nov-25 03:34:05 - train - Epoch: 2, completion loss : 1.7324
+18-Nov-25 03:34:05 - train - Epoch: 2, align loss: 0.5760
+18-Nov-25 03:34:05 - train - [ja]
+18-Nov-25 03:34:05 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:34:08 - train - Hits @1: 0.050967218811537124
+18-Nov-25 03:34:08 - train - Hits @3: 0.20479555195181282
+18-Nov-25 03:34:08 - train - Hits @10: 0.37843159967566314
+18-Nov-25 03:34:08 - train - Mean rank: 644.3557280203869
+18-Nov-25 03:34:08 - train - Mean reciprocal rank: 0.15997270232538732
+18-Nov-25 03:34:08 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:34:08 - train - Hits @1: 0.05226641998149861
+18-Nov-25 03:34:08 - train - Hits @3: 0.23496762257169287
+18-Nov-25 03:34:08 - train - Hits @10: 0.4278445883441258
+18-Nov-25 03:34:08 - train - Mean rank: 523.8256244218317
+18-Nov-25 03:34:08 - train - Mean reciprocal rank: 0.17751045394919296
+18-Nov-25 03:34:08 - train - Best epoch: 2, Hits@1: 0.0523, Hits@3: 0.2350, Hits@10: 0.4278, MRR: 0.1775
+18-Nov-25 03:34:13 - train - Epoch: 2, completion loss : 2.8116
+18-Nov-25 03:34:21 - train - Epoch: 2, completion loss : 2.1503
+18-Nov-25 03:34:21 - train - Epoch: 2, align loss: 0.5434
+18-Nov-25 03:34:21 - train - [ja]
+18-Nov-25 03:34:21 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:34:24 - train - Hits @1: 0.06405652727904552
+18-Nov-25 03:34:24 - train - Hits @3: 0.24244179311942546
+18-Nov-25 03:34:24 - train - Hits @10: 0.4112127881385382
+18-Nov-25 03:34:24 - train - Mean rank: 511.55716436928066
+18-Nov-25 03:34:24 - train - Mean reciprocal rank: 0.18369462657752128
+18-Nov-25 03:34:24 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:34:24 - train - Hits @1: 0.07354301572617947
+18-Nov-25 03:34:24 - train - Hits @3: 0.2807585568917669
+18-Nov-25 03:34:24 - train - Hits @10: 0.45605920444033304
+18-Nov-25 03:34:24 - train - Mean rank: 420.3723404255319
+18-Nov-25 03:34:24 - train - Mean reciprocal rank: 0.20770574924388233
+18-Nov-25 03:34:24 - train - Best epoch: 2, Hits@1: 0.0735, Hits@3: 0.2808, Hits@10: 0.4561, MRR: 0.2077
+18-Nov-25 03:34:28 - train - Epoch: 2, completion loss : 3.5591
+18-Nov-25 03:34:36 - train - Epoch: 2, completion loss : 1.9347
+18-Nov-25 03:34:36 - train - Epoch: 2, align loss: 0.5754
+18-Nov-25 03:34:36 - train - [ja]
+18-Nov-25 03:34:36 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:34:38 - train - Hits @1: 0.07204911386540021
+18-Nov-25 03:34:38 - train - Hits @3: 0.24985520676473996
+18-Nov-25 03:34:38 - train - Hits @10: 0.4143403220201552
+18-Nov-25 03:34:38 - train - Mean rank: 519.1749102281941
+18-Nov-25 03:34:38 - train - Mean reciprocal rank: 0.19082786999579698
+18-Nov-25 03:34:38 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:34:39 - train - Hits @1: 0.09019426456984274
+18-Nov-25 03:34:39 - train - Hits @3: 0.288159111933395
+18-Nov-25 03:34:39 - train - Hits @10: 0.4588344125809436
+18-Nov-25 03:34:39 - train - Mean rank: 424.64569842738206
+18-Nov-25 03:34:39 - train - Mean reciprocal rank: 0.21924281238785404
+18-Nov-25 03:34:39 - train - Best epoch: 2, Hits@1: 0.0902, Hits@3: 0.2882, Hits@10: 0.4588, MRR: 0.2192
+18-Nov-25 03:34:44 - train - Epoch: 2, completion loss : 2.2092
+18-Nov-25 03:34:52 - train - Epoch: 2, completion loss : 1.3167
+18-Nov-25 03:34:52 - train - Epoch: 2, align loss: 0.5547
+18-Nov-25 03:34:52 - train - [ja]
+18-Nov-25 03:34:52 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:34:54 - train - Hits @1: 0.09706938491833661
+18-Nov-25 03:34:54 - train - Hits @3: 0.28113054558091044
+18-Nov-25 03:34:54 - train - Hits @10: 0.4538399165990965
+18-Nov-25 03:34:54 - train - Mean rank: 438.93907100660255
+18-Nov-25 03:34:54 - train - Mean reciprocal rank: 0.21997179521979895
+18-Nov-25 03:34:54 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:34:55 - train - Hits @1: 0.11840888066604996
+18-Nov-25 03:34:55 - train - Hits @3: 0.32608695652173914
+18-Nov-25 03:34:55 - train - Hits @10: 0.5050878815911193
+18-Nov-25 03:34:55 - train - Mean rank: 357.51988899167435
+18-Nov-25 03:34:55 - train - Mean reciprocal rank: 0.25380732848031046
+18-Nov-25 03:34:55 - train - Best epoch: 2, Hits@1: 0.1184, Hits@3: 0.3261, Hits@10: 0.5051, MRR: 0.2538
+18-Nov-25 03:35:01 - train - Epoch: 2, completion loss : 1.8388
+18-Nov-25 03:35:13 - train - Epoch: 2, completion loss : 1.6463
+18-Nov-25 03:35:13 - train - Epoch: 2, align loss: 0.5870
+18-Nov-25 03:35:13 - train - [ja]
+18-Nov-25 03:35:13 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:35:16 - train - Hits @1: 0.0946368585659678
+18-Nov-25 03:35:16 - train - Hits @3: 0.2949148615776671
+18-Nov-25 03:35:16 - train - Hits @10: 0.4788601876520329
+18-Nov-25 03:35:16 - train - Mean rank: 394.193212093131
+18-Nov-25 03:35:16 - train - Mean reciprocal rank: 0.22693384535446845
+18-Nov-25 03:35:16 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:35:16 - train - Hits @1: 0.10407030527289547
+18-Nov-25 03:35:16 - train - Hits @3: 0.33903792784458836
+18-Nov-25 03:35:16 - train - Hits @10: 0.5249768732654949
+18-Nov-25 03:35:16 - train - Mean rank: 319.0388529139685
+18-Nov-25 03:35:16 - train - Mean reciprocal rank: 0.25281974267650265
+18-Nov-25 03:35:16 - train - Best epoch: 2, Hits@1: 0.1041, Hits@3: 0.3390, Hits@10: 0.5250, MRR: 0.2528
+18-Nov-25 03:35:30 - train - Epoch: 2, completion loss : 1.3035
+18-Nov-25 03:35:40 - train - Epoch: 2, completion loss : 1.0443
+18-Nov-25 03:35:40 - train - Epoch: 2, align loss: 0.6262
+18-Nov-25 03:35:40 - train - [ja]
+18-Nov-25 03:35:40 - train - KG completion on eval set [ja]!!!
+18-Nov-25 03:35:43 - train - Hits @1: 0.11699293409011931
+18-Nov-25 03:35:43 - train - Hits @3: 0.30939418510367195
+18-Nov-25 03:35:43 - train - Hits @10: 0.4846519170624348
+18-Nov-25 03:35:43 - train - Mean rank: 415.7935827638133
+18-Nov-25 03:35:43 - train - Mean reciprocal rank: 0.24304649319440597
+18-Nov-25 03:35:43 - train - KG completion on test set [ja]!!!
+18-Nov-25 03:35:43 - train - Hits @1: 0.13737280296022203
+18-Nov-25 03:35:43 - train - Hits @3: 0.36308973172987974
+18-Nov-25 03:35:43 - train - Hits @10: 0.5333024976873265
+18-Nov-25 03:35:43 - train - Mean rank: 333.3418131359852
+18-Nov-25 03:35:43 - train - Mean reciprocal rank: 0.2784613921594348
+18-Nov-25 03:35:43 - train - Best epoch: 2, Hits@1: 0.1374, Hits@3: 0.3631, Hits@10: 0.5333, MRR: 0.2785
+18-Nov-25 03:35:44 - train - Hits@[1, 3, 5, 10] = [82.644 93.076 94.874 96.493]%, mr = 4.202, mrr = 0.881259
+18-Nov-25 03:35:46 - train - Hits@[1, 3, 5, 10] = [84.825 92.632 94.825 96.491]%, mr = 5.386, mrr = 0.892680
+18-Nov-25 03:35:48 - train - Hits@[1, 3, 5, 10] = [83.375 90.815 93.267 95.345]%, mr = 11.335, mrr = 0.877515
+18-Nov-25 03:35:49 - train - Hits@[1, 3, 5, 10] = [83.668 92.751 94.672 96.07 ]%, mr = 4.735, mrr = 0.885928
+18-Nov-25 03:35:51 - train - Hits@[1, 3, 5, 10] = [85.758 92.044 93.626 95.121]%, mr = 9.253, mrr = 0.893335
+18-Nov-25 03:35:54 - train - Hits@[1, 3, 5, 10] = [75.954 84.818 87.405 90.034]%, mr = 24.664, mrr = 0.812033
+18-Nov-25 03:35:55 - train - Hits@[1, 3, 5, 10] = [85.443 93.852 95.75  97.74 ]%, mr = 3.106, mrr = 0.900794
+18-Nov-25 03:35:57 - train - Hits@[1, 3, 5, 10] = [81.627 89.844 91.361 93.51 ]%, mr = 13.571, mrr = 0.862041
+18-Nov-25 03:35:59 - train - Hits@[1, 3, 5, 10] = [75.894 85.872 88.609 90.905]%, mr = 20.717, mrr = 0.816336
+18-Nov-25 03:36:02 - train - Hits@[1, 3, 5, 10] = [79.366 88.154 90.371 92.778]%, mr = 16.992, mrr = 0.844305
+18-Nov-25 03:36:02 - train - KGA (alignment) eval — Epoch 2: Hits@[1, 3, 5, 10] = [81.2364 89.6633 91.7912 93.8501]%, mr = 13.286, mrr = 0.860290
+18-Nov-25 03:36:02 - train - Best Test KGC — Epoch 2: Hits@1: 0.1374, Hits@3: 0.3631, Hits@10: 0.5333, MRR: 0.2785
+18-Nov-25 03:36:02 - train - Best Test KGA overall — Epoch 2: Hits@[1, 3, 5, 10] = [81.2364 89.6633 91.7912 93.8501]%, mr = 13.286, mrr = 0.860290
+18-Nov-25 03:36:02 - train - Training finished. Total runtime: 7m08s
+18-Nov-25 03:46:18 - train - hello
+18-Nov-25 03:46:18 - train - Using GPU [cuda:0] (CUDA_VISIBLE_DEVICES set)--------------------------------------------------------------------------------
+18-Nov-25 03:46:18 - train - Number of KGs is 5
+18-Nov-25 03:46:18 - train - Number of KGs is 5
+18-Nov-25 03:46:18 - train - Loading embedding name from file...
